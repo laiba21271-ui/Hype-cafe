@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | Hype Cafe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="file.css">
+</head>
+<body>
+
+<header class="nav-bar">
+    <a href="index.html" class="logo">
+        <img src="logo.png" alt="Hype Cafe">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+
+        <form class="nav-search" id="navSearch">
+            <input type="search" id="searchInput" placeholder="Search menu...">
+            <button type="submit">Search</button>
+        </form>
+    </nav>
+</header>
+
+<main class="menu-page">
+
+    <div class="menu-title">
+        <h1>Our Menu</h1>
+        <p>Discover your next favorite at Hype Cafe.</p>
+    </div>
+
+    <div class="menu-search">
+        <input type="search" id="menuSearch"
+            placeholder="Search coffee, sandwiches, desserts...">
+        <button type="button" id="clearSearch">Clear</button>
+    </div>
+
+    <p id="searchMessage" class="search-message" aria-live="polite"></p>
+
+    <div class="menu-products">
+
+        <article class="menu-product"
+            data-name="Egg Sandwich"
+            data-price="330 PKR"
+            data-description="A freshly prepared egg sandwich for a delicious meal."
+            data-image="burger.webp">
+            <img src="burger.webp" alt="Egg Sandwich">
+            <div class="menu-product-info">
+                <h2>Egg Sandwich</h2>
+                <p>330 PKR</p>
+                <button class="details-button" type="button">View Details</button>
+            </div>
+        </article>
+
+        <article class="menu-product"
+            data-name="Nutty Royale Hot Coffee"
+            data-price="600 PKR"
+            data-description="Rich and comforting hot coffee, carefully prepared."
+            data-image="caremel-flavor.jpg">
+            <img src="caremel-flavor.jpg" alt="Nutty Royale Hot Coffee">
+            <div class="menu-product-info">
+                <h2>Nutty Royale Hot Coffee</h2>
+                <p>600 PKR</p>
+                <button class="details-button" type="button">View Details</button>
+            </div>
+        </article>
+
+        <article class="menu-product"
+            data-name="Choco Chip Cookie"
+            data-price="650 PKR"
+            data-description="A sweet chocolate chip treat for dessert lovers."
+            data-image="choco-chip.webp">
+            <img src="choco-chip.webp" alt="Choco Chip Cookie">
+            <div class="menu-product-info">
+                <h2>Choco Chip Cookie</h2>
+                <p>650 PKR</p>
+                <button class="details-button" type="button">View Details</button>
+            </div>
+        </article>
+
+        <article class="menu-product"
+            data-name="Caramel Crown Coffee"
+            data-price="330 PKR"
+            data-description="A smooth coffee with a delicious caramel flavor."
+            data-image="about-pic.jpg">
+            <img src="about-pic.jpg" alt="Caramel Crown Coffee">
+            <div class="menu-product-info">
+                <h2>Caramel Crown Coffee</h2>
+                <p>330 PKR</p>
+                <button class="details-button" type="button">View Details</button>
+            </div>
+        </article>
+
+    </div>
+</main>
+
+<!-- PRODUCT POPUP -->
+<div class="modal-overlay" id="productModal" aria-hidden="true">
+    <div class="product-modal" role="dialog" aria-modal="true"
+        aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose"
+            aria-label="Close popup">&times;</button>
+
+        <img id="modalImage" src="" alt="">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <p id="modalPrice" class="modal-price"></p>
+    </div>
+</div>
+
+<script src="site.js" defer></script>
+</body>
+</html>

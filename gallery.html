@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Hype Cafe</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="file.css">
+</head>
+<body>
+
+<header class="nav-bar">
+    <a href="index.html" class="logo">
+        <img src="logo.png" alt="Hype Cafe">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+
+        <form class="nav-search" id="navSearch">
+            <input type="search" id="searchInput" placeholder="Search menu...">
+            <button type="submit">Search</button>
+        </form>
+    </nav>
+</header>
+
+<main>
+    <section class="gallery-intro">
+        <h1>Gallery</h1>
+        <p>Welcome to the Hype Cafe Gallery, where every moment tells a story. Explore beautiful memories, delicious treats and special experiences shared by our wonderful customers. Share your photos, leave a review and become part of our community.</p>
+    </section>
+
+    <section class="photo-grid">
+        <div class="photo1"></div>
+        <div class="photo2"></div>
+        <div class="photo3"></div>
+        <div class="photo4"></div>
+        <div class="photo5"></div>
+        <div class="photo6"></div>
+        <div class="photo7"></div>
+        <div class="photo8"></div>
+        <div class="photo9"></div>
+        <div class="photo10"></div>
+    </section>
+
+    <section class="community-gallery" id="gallery">
+
+        <div class="gallery-heading">
+            <span class="gallery-eyebrow">THE HYPE COMMUNITY</span>
+            <h2>Your Moments, Your Stories</h2>
+            <p>Visited Hype Cafe? Share your experience and your favorite moments with us.</p>
+        </div>
+
+        <div class="community-grid">
+
+            <form id="reviewForm" class="community-card">
+                <h3>Share Your Experience</h3>
+                <p>Tell us how we did.</p>
+
+                <label for="reviewName">Your name</label>
+                <input id="reviewName" maxlength="60"
+                    placeholder="Enter your name" required>
+
+                <label>Your rating</label>
+                <div class="star-rating" id="starRating">
+                    <button type="button" data-rating="1" aria-label="1 star">★</button>
+                    <button type="button" data-rating="2" aria-label="2 stars">★</button>
+                    <button type="button" data-rating="3" aria-label="3 stars">★</button>
+                    <button type="button" data-rating="4" aria-label="4 stars">★</button>
+                    <button type="button" data-rating="5" aria-label="5 stars">★</button>
+                </div>
+
+                <label for="reviewText">Your review</label>
+                <textarea id="reviewText" maxlength="1000"
+                    placeholder="Write about your experience..." required></textarea>
+
+                <button class="gallery-btn" type="submit">Submit Review</button>
+                <p id="reviewMessage" class="form-message" aria-live="polite"></p>
+            </form>
+
+            <form id="photoForm" class="community-card">
+                <h3>Share Your Cafe Moments</h3>
+                <p>Upload a photo from your visit.</p>
+
+                <label for="photoName">Your name</label>
+                <input id="photoName" maxlength="60"
+                    placeholder="Enter your name" required>
+
+                <label for="photoCaption">Photo caption</label>
+                <input id="photoCaption" maxlength="200"
+                    placeholder="Coffee with friends...">
+
+                <label for="customerPhoto">Choose a photo</label>
+                <input id="customerPhoto" type="file"
+                    accept="image/jpeg,image/png,image/webp" required>
+
+                <div id="photoPreview" class="photo-preview">
+                    Your photo preview will appear here.
+                </div>
+
+                <label class="consent-label">
+                    <input id="photoConsent" type="checkbox" required>
+                    I have permission to share this photo publicly.
+                </label>
+
+                <button class="gallery-btn" type="submit">Upload Photo</button>
+                <p id="photoMessage" class="form-message" aria-live="polite"></p>
+            </form>
+
+        </div>
+
+        <div class="public-gallery">
+            <h3>Moments Shared by You</h3>
+            <div id="customerGallery" class="customer-gallery">
+                <p>Loading community photos...</p>
+            </div>
+        </div>
+
+        <div class="public-reviews">
+            <h3>What Our Customers Say</h3>
+            <div id="customerReviews" class="customer-reviews">
+                <p>Loading customer reviews...</p>
+            </div>
+        </div>
+
+    </section>
+</main>
+
+<script src="site.js" defer></script>
+<script type="module" src="gallery.js"></script>
+
+</body>
+</html>
